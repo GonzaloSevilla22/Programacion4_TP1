@@ -1,0 +1,54 @@
+<link rel="stylesheet" href="/static/styles.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usuarios – UTN</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="lista-page">
+ 
+    <div class="lista-container">
+        <header class="lista-header">
+            <div class="login-logo">
+                <div class="logo-badge">U</div>
+                <div>
+                    <div class="logo-title">UTN Mendoza</div>
+                    <div class="logo-sub">Programación 4 · TP1</div>
+                </div>
+            </div>
+        </header>
+ 
+        <h2 class="lista-heading">Gestión de Usuarios</h2>
+        <p class="lista-desc">Listado de usuarios registrados en el sistema</p>
+ 
+        <div class="search-bar">
+            <input type="text" id="busqueda" placeholder="Buscar por usuario…" />
+            <button class="btn-primary" onclick="buscar()">Buscar</button>
+            <button class="btn-ghost" onclick="document.getElementById('busqueda').value=''; cargarUsuarios()">Ver todos</button>
+        </div>
+ 
+        <p id="sinResultados" class="sin-resultados"></p>
+ 
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuario</th>
+                        <th>Bloqueado</th>
+                        <th>Apellido</th>
+                        <th>Nombre</th>
+                        <th>Bloquear</th>
+                        <th>Desbloquear</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla"></tbody>
+            </table>
+        </div>
+    </div>
+ 
+    <script src="/static/script.js"></script>
+</body>
+</html>

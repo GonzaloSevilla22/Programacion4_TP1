@@ -1,0 +1,41 @@
+<link rel="stylesheet" href="/static/styles.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login – UTN</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="login-page">
+ 
+    <div class="login-card">
+        <div class="login-logo">
+            <div class="logo-badge">U</div>
+            <div>
+                <div class="logo-title">UTN Mendoza</div>
+                <div class="logo-sub">Programación 4 · TP1</div>
+            </div>
+        </div>
+ 
+        <h2 class="login-heading">Bienvenido</h2>
+        <p class="login-desc">Ingresá tus credenciales para continuar</p>
+ 
+        <div class="field">
+            <label for="user">Usuario</label>
+            <input type="text" id="user" placeholder="Ingresá tu usuario" autocomplete="username" />
+        </div>
+ 
+        <div class="field">
+            <label for="pass">Clave</label>
+            <input type="password" id="pass" placeholder="Ingresá tu clave" autocomplete="current-password" />
+        </div>
+ 
+        <button class="btn-primary" onclick="login()">Ingresar</button>
+ 
+        <p id="mensaje" class="error-msg"></p>
+    </div>
+ 
+    <script src="/static/script.js"></script>
+</body>
+</html>
